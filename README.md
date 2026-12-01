@@ -46,6 +46,8 @@ document, so treat the protocol notes as observations, not a specification.
 
 ## TODO
 
+| outstanding tasks |
+|---|
 | Finish reverse engineering RGB LED protocol |
 | Reverse engineer Spa Power Blower handshake |
 | Switch controller to SP1200 mode and grab commands for Pump 2A and 2B |
