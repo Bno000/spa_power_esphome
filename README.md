@@ -30,6 +30,7 @@ document, so treat the protocol notes as observations, not a specification.
 
 ## Keys successfully mapped
 
+| Mode | Status |
 |---|---|
 | Light Level | Confirmed |
 | Light Effect Mode | Confirmed |
@@ -45,12 +46,10 @@ document, so treat the protocol notes as observations, not a specification.
 
 ## TODO
 
-|---|---|
 | Finish reverse engineering RGB LED protocol |
 | Reverse engineer Spa Power Blower handshake |
 | Switch controller to SP1200 mode and grab commands for Pump 2A and 2B |
 | Analyse behaviour and protocol in different modes |
-| 
 
 
 
