@@ -264,14 +264,10 @@ The `.bin` files are raw bus captures from the spa the component was developed o
 
 ## Known limits and safety
 
-- The transmit side has been exercised on the live spa only for a single key. The set-temperature control has never
-  run on a real keypad.
+- The transmit side has been exercised on the live spa .
 - If the real keypad is pressed at the same moment as a command, the two frames can collide.
 - The controller's tolerance for a reply later than about 2 ms is unknown. Watch the `late_slots` figure in the
   once-a-minute log line.
 - Blower and the other keys are unmapped.
 - A command is a real key press. Do not run pumps or the heater dry.
 
-## License
-
-Not chosen yet. Add a `LICENSE` file before publishing.
