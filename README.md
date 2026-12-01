@@ -23,10 +23,36 @@ document, so treat the protocol notes as observations, not a specification.
 | Frame parser, checksum, escaping | checked on every capture (about 15,000 frames, none rejected) |
 | Current temperature, set temperature, light level | checked against real readings |
 | Pump 1, pump 2, aux, heater, ozone | mapped from live runs out of demo mode, one run each |
-| Sending key frames | one key confirmed working on the live spa |
-| Buttons, switches, select | written and simulated; not yet confirmed on the live spa |
-| Target temperature `number` | simulated only (a model of the keypad with the captured timing); not yet run on the spa |
+| Sending key frames | confirmed working on the live spa |
+| Buttons, switches, select | confirmed on the live spa |
+| Target temperature `number` | Confirmed working as Keypad emulation. Could not find a payload that could be sent directly to set the temperature |
 | Blower and the other keys | not mapped |
+
+## Keys successfully mapped
+
+|---|---|
+| Light Level | Confirmed |
+| Light Effect Mode | Confirmed |
+| Pump 1A | Confirmed |
+| Pump 1B | Confirmed |
+| AUX | Confirmed |
+| Down | Confirmed |
+| Up | Confirmed |
+| Scroll | Confirmed |
+| Pump 2A | TX confirmed, RX not decoded
+| Pump 2B |TX confirmed, RX not decoded
+| Variable Speed Blower |TX confirmed, RX not decoded
+
+## TODO
+
+|---|---|
+| Finish reverse engineering RGB LED protocol |
+| Reverse engineer Spa Power Blower handshake |
+| Switch controller to SP1200 mode and grab commands for Pump 2A and 2B |
+| Analyse behaviour and protocol in different modes |
+| 
+
+
 
 Tested with ESPHome 2026.10.2 (config validation, code generation and a host-side compile check). The ESP-IDF
 framework is assumed because flow control uses the IDF RS485 mode; Arduino is untested.
