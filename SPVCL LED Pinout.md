@@ -1,3 +1,4 @@
+<img width="1092" height="1092" alt="spvcl" src="https://github.com/user-attachments/assets/094bfdc0-4d99-472b-b3bb-fbcadc215749" />
 # SPVCL LED Pinout
 
 Not yet tested and confirmed.
