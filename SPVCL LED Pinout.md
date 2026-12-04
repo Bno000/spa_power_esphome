@@ -1,4 +1,4 @@
-<img width="1092" height="1092" alt="spvcl" src="https://github.com/user-attachments/assets/094bfdc0-4d99-472b-b3bb-fbcadc215749" />
+
 # SPVCL LED Pinout
 
 Not yet tested and confirmed.
@@ -10,4 +10,4 @@ I do not have an LED to confirm.
 Pinout appears to be per below.
 Tested RGB with a logic analyser
 
-
+<img width="500" height="500" alt="spvcl" src="https://github.com/user-attachments/assets/ae66557e-38ec-4886-85fa-cd5b9ae4c178" />
