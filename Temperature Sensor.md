@@ -1,12 +1,11 @@
-#Information about the temperature sensor
+# Information about the temperature sensor
 
 The temp sensor uses a Dallas 18B20 temp sensor
 
 Wiring to the main sensor in the tube is
 
 | Colour | Purpose |
-|--|--|
-
+|---|---|
 | RED | 5v |
 | BLACK | GND |
 | GREEN | DATA |
