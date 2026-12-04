@@ -1,4 +1,4 @@
-# Spa Power SP800 ESPHome COmponent
+# Spa Power SP800 ESPHome Component
 
 An ESPHome component for the keypad bus of a Spa Power SP800 spa pack (the keypad is believed to be an SP1200 type).
 It listens to the bus and publishes the spa's state to Home Assistant, and it can press the keypad's keys for you,
