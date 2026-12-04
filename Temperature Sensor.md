@@ -1,8 +1,8 @@
-# Information about the temperature sensor
+# In Pool Temperature Sensor
 
-The temp sensor uses a Dallas 18B20 temp sensor
+The sensor is a Dallas 18B20
 
-Wiring to the main sensor in the tube is
+## Heater Tube Sensor
 
 | Colour | Purpose |
 |---|---|
@@ -10,6 +10,6 @@ Wiring to the main sensor in the tube is
 | BLACK | GND |
 | GREEN | DATA |
 
-Unconfirmed, but based on the pinouts of the internal sensor I suspect the external sensor is wired per below.
+## In Pool Temperature Sensor
 
 <img width="500" height="500" alt="temp" src="https://github.com/user-attachments/assets/1e979f96-a57e-45fc-8da7-b9acd6170329" />
